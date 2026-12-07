@@ -30,6 +30,7 @@ export async function DemoStart({
         <h1 className="text-2xl font-semibold tracking-[-0.02em]">{t("title")}</h1>
         <p className="text-sm leading-relaxed text-slate">{t("body")}</p>
         <p className="text-sm leading-relaxed text-ink">{t("kept", { hours: DEMO_HOURS })}</p>
+        <p className="text-[12.5px] leading-relaxed text-bronze-deep">{t("prototype")}</p>
       </div>
       {notice && (
         <p role="status" className="rounded-md bg-warning-soft px-3 py-2 text-[13px] text-warning">

@@ -385,7 +385,8 @@
     "sourceButton": "Hent koden og kør den selv",
     "loginButton": "Log ind",
     "registerButton": "Opret konto",
-    "backToDemo": "Tilbage til demoen"
+    "backToDemo": "Tilbage til demoen",
+    "prototype": "Bemærk: Dette er en ufærdig prototype, der stadig er under udvikling."
   },
   "nav": {
     "profile": "Profil",
